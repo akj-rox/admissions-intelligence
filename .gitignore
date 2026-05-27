@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Claude Code local settings (keep skills tracked, ignore local overrides)
+.claude/settings.local.json
+
+# Optional: if you'd rather keep YOUR filled-in personal data private when sharing a fork,
+# uncomment the lines below. (Left commented so the templates ship with the repo.)
+# Personal/
+# Planning/
+# Reviews/log/*.md
